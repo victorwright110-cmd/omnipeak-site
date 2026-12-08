@@ -63,11 +63,25 @@ function toggleMobileMenu() {
   if (menu) menu.classList.toggle('hidden');
 }
 
+let lastHoverOpenAt = 0;
+
 function toggleMoreExperiences(forceState) {
   const panel = document.getElementById('moreExperiencesPanel');
   const btn = document.getElementById('moreExperiencesBtn');
   if (!panel) return;
-  const shouldOpen = typeof forceState === 'boolean' ? forceState : panel.classList.contains('hidden');
+  if (typeof forceState === 'boolean') {
+    if (forceState && panel.classList.contains('hidden')) {
+      lastHoverOpenAt = Date.now();
+    }
+    panel.classList.toggle('hidden', !forceState);
+    if (btn) btn.setAttribute('aria-expanded', forceState ? 'true' : 'false');
+    return;
+  }
+  // If mouseenter/touch just opened the menu moments before click, keep it open cleanly.
+  if (!panel.classList.contains('hidden') && Date.now() - lastHoverOpenAt < 400) {
+    return;
+  }
+  const shouldOpen = panel.classList.contains('hidden');
   panel.classList.toggle('hidden', !shouldOpen);
   if (btn) btn.setAttribute('aria-expanded', shouldOpen ? 'true' : 'false');
 }
