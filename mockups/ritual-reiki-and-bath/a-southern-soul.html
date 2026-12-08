@@ -3,8 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>A Southern Soul — Luxury Southern Heritage, Botanical Wellness & Lifestyle | Jill Alison Hatcher</title>
-  <meta name="description" content="A Southern Soul by Jill Alison Hatcher. An invitation to live beautifully, intentionally, and wholeheartedly through The Sanctuary, The Studio, The Soaking House, The Mercantile, The Library, The Ritual Room, The Gathering Porch, and The Comfort Cupboard.">
+  <title>A Southern Soul — Southern Heritage, Botanical Wellness &amp; Lifestyle | Jill Alison Hatcher</title>
+  <meta name="description" content="A Southern Soul by Jill Alison Hatcher. Explore The Sanctuary, The Studio, The Soaking House, The Mercantile, The Library, The Ritual Room, The Gathering Porch, and The Comfort Cupboard.">
+  <link rel="canonical" href="https://jillalisonhatcher.com/">
+  <meta property="og:title" content="A Southern Soul — Jill Alison Hatcher">
+  <meta property="og:description" content="A thoughtfully curated world of Southern heritage, soulful wellness, botanical rituals, meaningful treasures, and gracious living.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jillalisonhatcher.com/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "A Southern Soul",
+    "url": "https://jillalisonhatcher.com/",
+    "founder": {
+      "@type": "Person",
+      "name": "Jill Alison Hatcher"
+    }
+  }
+  </script>
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -230,14 +247,13 @@
           <a href="#contact" class="hover:text-gold-300 transition py-1 whitespace-nowrap">Contact</a>
         </nav>
 
-        <!-- Saved Preview Bag / Mobile Trigger -->
+        <!-- Phase 1 Inquiry Button & Mobile Menu Trigger -->
         <div class="flex items-center gap-2">
-          <button onclick="togglePreviewBag()" class="relative p-2 rounded-full border border-gold-500/35 bg-plum-900/70 text-gold-300 hover:border-gold-400 hover:text-white transition" title="Open Preview Curation List" aria-label="Open Preview Curation List">
-            <i class="fa-solid fa-bookmark text-xs"></i>
-            <span id="bagCountBadge" class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-gold-500 text-plum-950 font-bold text-[9px] flex items-center justify-center">0</span>
+          <button type="button" onclick="openInquiryModal('General Website Inquiry')" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full border border-gold-500/45 bg-plum-900/75 text-gold-300 hover:bg-gold-500 hover:text-plum-950 text-[10.5px] uppercase tracking-[0.16em] font-semibold transition">
+            <span>Inquire</span>
           </button>
 
-          <button onclick="document.getElementById('mobileMenu').classList.toggle('hidden')" class="lg:hidden p-2 rounded-lg border border-gold-500/30 text-gold-300 hover:text-white" aria-label="Toggle Menu">
+          <button type="button" onclick="document.getElementById('mobileMenu').classList.toggle('hidden')" class="lg:hidden p-2 rounded-lg border border-gold-500/30 text-gold-300 hover:text-white" aria-label="Toggle Menu">
             <i class="fa-solid fa-bars-staggered text-base"></i>
           </button>
         </div>
@@ -261,6 +277,11 @@
       <a href="#contact" onclick="closeMobileNav()" class="mt-2 block py-2.5 rounded-lg border border-gold-500/35 text-center text-xs uppercase tracking-widest text-gold-300">Contact &amp; Inquiries</a>
     </div>
   </header>
+
+  <!-- ========================================================================= -->
+  <!-- MAIN DOCUMENT CONTENT                                                     -->
+  <!-- ========================================================================= -->
+  <main>
 
   <!-- ========================================================================= -->
   <!-- 2. CINEMATIC HERO SECTION — MIDNIGHT BOTANICAL FOUNDATION + OIL POURING   -->
@@ -814,11 +835,11 @@
             </div>
 
             <div class="flex flex-wrap items-center gap-4 pt-1">
-              <button type="button" onclick="savePreviewItem('Miss Mom\'s Moonshine', 'The Soaking House — Signature Collection')" class="px-7 py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 text-plum-950 font-bold text-xs uppercase tracking-[0.2em] transition">
-                Save to Preview List
+              <button type="button" onclick="openInquiryModal('Miss Mom\'s Moonshine Product & Launch Inquiry')" class="px-7 py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 text-plum-950 font-bold text-xs uppercase tracking-[0.2em] transition">
+                Inquire About Moonshine
               </button>
-              <button type="button" onclick="openInquiryModal('Miss Mom\'s Moonshine Launch Notification')" class="px-6 py-3.5 rounded-full border border-gold-500/45 text-gold-200 hover:bg-plum-900 text-xs uppercase tracking-[0.2em] transition">
-                Launch Notification Inquiry
+              <button type="button" onclick="openInquiryModal('Soaking House Collection Updates')" class="px-6 py-3.5 rounded-full border border-gold-500/45 text-gold-200 hover:bg-plum-900 text-xs uppercase tracking-[0.2em] transition">
+                Join Launch List
               </button>
             </div>
           </div>
@@ -826,15 +847,15 @@
         </div>
       </div>
 
-      <!-- EXTENSIBLE 11-CATEGORY APOTHECARY ARCHITECTURE (NO INVENTED PRICES/INVENTORY) -->
+      <!-- EXTENSIBLE 11-CATEGORY APOTHECARY SHOWCASE (PHASE 1 PRESENTATION — NO INVENTED PRICES/INVENTORY) -->
       <div class="space-y-8">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <div>
-            <span class="text-[11px] uppercase tracking-[0.28em] text-gold-400 block mb-1">Extensible Category Architecture</span>
-            <h3 class="font-serif text-2xl sm:text-4xl font-bold text-parchment-50">The Eleven Soaking House Collections</h3>
+            <span class="text-[11px] uppercase tracking-[0.28em] text-gold-400 block mb-1">Apothecary Presentation Catalog</span>
+            <h3 class="font-serif text-2xl sm:text-4xl font-bold text-parchment-50">Bath &amp; Body Collections</h3>
           </div>
           <span class="text-[11px] uppercase tracking-widest text-parchment-300 border border-gold-500/30 px-3.5 py-1.5 rounded-full bg-plum-950/60">
-            Mockup Preview Catalog &bull; E-Commerce Ready
+            Presentation Showcase &bull; Direct Inquiries
           </span>
         </div>
 
@@ -876,78 +897,45 @@
         </p>
       </div>
 
-      <!-- A. THE ALCHEMIST'S ATELIER (PRESERVED & REFINED INTERACTIVE CUSTOM RITUAL EXPLORER) -->
-      <div id="alchemist" class="rounded-3xl bg-white/90 border border-gold-500/40 p-7 sm:p-10 lg:p-12 shadow-lg space-y-8">
+      <!-- A. THE ALCHEMIST'S ATELIER (PHASE 1 INFORMATIONAL SHOWCASE — CUSTOM BUILDER RESERVED FOR PHASE 2) -->
+      <div id="alchemist" class="rounded-3xl bg-white/95 border border-gold-500/40 p-7 sm:p-10 lg:p-12 shadow-lg space-y-8">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-parchment-300 pb-5">
           <div>
-            <span class="text-[11px] uppercase tracking-[0.28em] text-botanical-700 font-semibold block mb-1">Mercantile Experience A &bull; Interactive Preview</span>
+            <span class="text-[11px] uppercase tracking-[0.28em] text-botanical-700 font-semibold block mb-1">Mercantile Showcase A &bull; Bespoke Concept</span>
             <h3 class="font-serif text-3xl sm:text-4xl font-bold text-plum-950">The Alchemist’s Atelier</h3>
           </div>
-          <span class="text-xs font-serif italic text-amber-700">Explore Your Personal Bath &amp; Sanctuary Ritual</span>
+          <span class="text-xs font-serif italic text-amber-700">Personal Bath &amp; Botanical Ritual Curation</span>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          <!-- Left: Mood & Celestial Selectors -->
-          <div class="lg:col-span-6 space-y-5">
-            <div>
-              <span class="text-xs uppercase tracking-[0.2em] text-parchment-700 font-semibold block mb-3">1. Select Your Evening Intention</span>
-              <div class="grid grid-cols-2 gap-3" id="atelierMoodBtns">
-                <button type="button" onclick="updateAtelier('rest')" data-atelier="rest" class="atelier-btn p-4 rounded-xl border-2 border-amber-600 bg-parchment-100 text-left transition">
-                  <strong class="font-serif text-lg text-plum-950 block">Deep Rest</strong>
-                  <span class="text-[11px] text-parchment-700">Quiet release after dusk</span>
-                </button>
-                <button type="button" onclick="updateAtelier('magnolia')" data-atelier="magnolia" class="atelier-btn p-4 rounded-xl border border-parchment-400 bg-white text-left hover:border-amber-600 transition">
-                  <strong class="font-serif text-lg text-plum-950 block">Southern Warmth</strong>
-                  <span class="text-[11px] text-parchment-700">Comfort &amp; hospitality</span>
-                </button>
-                <button type="button" onclick="updateAtelier('clearing')" data-atelier="clearing" class="atelier-btn p-4 rounded-xl border border-parchment-400 bg-white text-left hover:border-amber-600 transition">
-                  <strong class="font-serif text-lg text-plum-950 block">Quiet Clearing</strong>
-                  <span class="text-[11px] text-parchment-700">Space for fresh reflection</span>
-                </button>
-                <button type="button" onclick="updateAtelier('stillness')" data-atelier="stillness" class="atelier-btn p-4 rounded-xl border border-parchment-400 bg-white text-left hover:border-amber-600 transition">
-                  <strong class="font-serif text-lg text-plum-950 block">Candlelit Stillness</strong>
-                  <span class="text-[11px] text-parchment-700">Grounded evening pause</span>
-                </button>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <p class="text-sm sm:text-base text-parchment-700 font-light leading-relaxed">
+              The Alchemist’s Atelier honors Jill’s vision for deeply personal soaking rituals inspired by Southern botanicals, natural mineral pairings, and lunar stillness.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs pt-2">
+              <div class="p-4 rounded-xl bg-parchment-100 border border-parchment-400">
+                <strong class="block font-serif text-base text-plum-950 mb-1">Botanical Inspiration</strong>
+                <span class="text-parchment-700 font-light">Magnolia, lavender, chamomile &amp; Southern herbs</span>
               </div>
-            </div>
-
-            <div>
-              <span class="text-xs uppercase tracking-[0.2em] text-parchment-700 font-semibold block mb-3">2. Choose Celestial &amp; Botanical Theme</span>
-              <div class="flex flex-wrap gap-2">
-                <button type="button" onclick="setAtelierMoon('Waxing Moon & Magnolia')" class="atelier-moon px-3.5 py-2 rounded-full bg-plum-950 text-gold-200 text-xs transition">Waxing Moon &amp; Magnolia</button>
-                <button type="button" onclick="setAtelierMoon('Full Moon & Amber Vessel')" class="atelier-moon px-3.5 py-2 rounded-full bg-parchment-200 border border-parchment-400 text-parchment-800 text-xs hover:border-amber-600 transition">Full Moon &amp; Amber Vessel</button>
-                <button type="button" onclick="setAtelierMoon('New Moon & Prayer Candle')" class="atelier-moon px-3.5 py-2 rounded-full bg-parchment-200 border border-parchment-400 text-parchment-800 text-xs hover:border-amber-600 transition">New Moon &amp; Prayer Candle</button>
+              <div class="p-4 rounded-xl bg-parchment-100 border border-parchment-400">
+                <strong class="block font-serif text-base text-plum-950 mb-1">Lunar Stillness</strong>
+                <span class="text-parchment-700 font-light">Seasonal &amp; evening reflection rhythms</span>
+              </div>
+              <div class="p-4 rounded-xl bg-parchment-100 border border-parchment-400">
+                <strong class="block font-serif text-base text-plum-950 mb-1">Tailored Care</strong>
+                <span class="text-parchment-700 font-light">Custom ritual curation planned for future release</span>
               </div>
             </div>
           </div>
 
-          <!-- Right: Live Ritual Summary Preview -->
-          <div class="lg:col-span-6 rounded-2xl bg-plum-950 text-parchment-100 p-7 sm:p-8 border border-gold-500/40 space-y-5">
-            <div class="flex items-center justify-between border-b border-gold-500/20 pb-3">
-              <div>
-                <span class="text-[10px] uppercase tracking-[0.25em] text-gold-400 block">Your Exploratory Ritual Summary</span>
-                <h4 class="font-serif text-2xl font-bold text-parchment-50" id="atelierSummaryTitle">Evening of Deep Rest</h4>
-              </div>
-              <span class="text-xs font-serif italic text-gold-300" id="atelierMoonDisplay">Waxing Moon &amp; Magnolia</span>
-            </div>
-
-            <div class="space-y-3 text-xs sm:text-sm">
-              <div class="p-3.5 rounded-xl bg-plum-900/75 border border-gold-500/20">
-                <strong class="text-gold-300 block font-serif text-base">Suggested Soaking House Pairing</strong>
-                <p class="text-parchment-300 font-light" id="atelierPairing1">Miss Mom’s Moonshine Bubble Bath + Mineral Bath Salts category pairing.</p>
-              </div>
-              <div class="p-3.5 rounded-xl bg-plum-900/75 border border-gold-500/20">
-                <strong class="text-gold-300 block font-serif text-base">Suggested Mercantile Pairing</strong>
-                <p class="text-parchment-300 font-light" id="atelierPairing2">Illume Intention Collection Candle in an antique bespoke vessel.</p>
-              </div>
-            </div>
-
-            <p class="text-[11px] text-parchment-400 italic">
-              Mockup customization preview—final formulations, pricing, and bespoke ordering options are pending confirmed product availability.
+          <div class="lg:col-span-5 rounded-2xl bg-plum-950 text-parchment-100 p-7 border border-gold-500/40 space-y-4">
+            <span class="text-[10px] uppercase tracking-[0.25em] text-gold-400 block">Future Custom Ordering Vision</span>
+            <h4 class="font-serif text-2xl font-bold text-parchment-50">Express Interest in Custom Rituals</h4>
+            <p class="text-xs text-parchment-300 font-light leading-relaxed">
+              Interactive custom ritual ordering will launch in a future phase alongside verified apothecary inventory. Reach out directly for early inquiries.
             </p>
-
-            <button type="button" onclick="savePreviewItem('Alchemist Custom Ritual: ' + document.getElementById('atelierSummaryTitle').innerText, document.getElementById('atelierMoonDisplay').innerText)" class="w-full py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 text-plum-950 font-bold text-xs uppercase tracking-[0.2em] transition">
-              Save Custom Ritual Concept to List
+            <button type="button" onclick="openInquiryModal('The Alchemist\'s Atelier — Custom Ritual Inquiry')" class="w-full py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 text-plum-950 font-bold text-xs uppercase tracking-[0.2em] transition">
+              Inquire About Atelier Offerings
             </button>
           </div>
         </div>
@@ -979,20 +967,15 @@
             <div class="p-3 rounded-xl bg-white border border-parchment-400 font-serif font-semibold text-plum-950 text-center sm:col-span-2">Intention Collection</div>
           </div>
 
-          <!-- Configurable 3 Wick Styles Preview (Awaiting Client Confirmation) -->
-          <div class="p-5 rounded-2xl bg-white/90 border border-gold-500/35 space-y-3">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <span class="text-[11px] uppercase tracking-[0.2em] text-botanical-700 font-semibold">Custom Order Wick Styles (3 Options)</span>
-              <span class="text-[10px] uppercase tracking-wider text-amber-700">Specifications Pending Confirmation</span>
+          <!-- Wick Options Note & Inquiry CTA (No Phase 2 Variant Configurator) -->
+          <div class="p-5 rounded-2xl bg-white/90 border border-gold-500/35 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="space-y-1">
+              <span class="text-[11px] uppercase tracking-[0.2em] text-botanical-700 font-semibold block">Handcrafted Custom Wick Options</span>
+              <p class="text-xs text-parchment-700 font-light">Three signature wick styles reserved for future custom candle orders (details pending final confirmation).</p>
             </div>
-            <div class="grid grid-cols-3 gap-2" id="wickStyleSelector">
-              <button type="button" onclick="selectWick('Wick Option I')" class="wick-btn py-2 px-3 rounded-lg border-2 border-amber-600 bg-parchment-100 text-xs font-semibold text-plum-950">Style I</button>
-              <button type="button" onclick="selectWick('Wick Option II')" class="wick-btn py-2 px-3 rounded-lg border border-parchment-400 bg-white text-xs text-parchment-700 hover:border-amber-600">Style II</button>
-              <button type="button" onclick="selectWick('Wick Option III')" class="wick-btn py-2 px-3 rounded-lg border border-parchment-400 bg-white text-xs text-parchment-700 hover:border-amber-600">Style III</button>
-            </div>
-            <p class="text-[11px] text-parchment-700 font-light" id="wickNote">
-              Selected: <strong>Wick Option I</strong> — Three distinct handcrafted wick styles will be finalized prior to launch.
-            </p>
+            <button type="button" onclick="openInquiryModal('ILLUME Handcrafted Candles Inquiry')" class="shrink-0 px-5 py-2.5 rounded-full bg-plum-950 hover:bg-plum-850 text-gold-200 text-xs uppercase tracking-[0.18em] font-semibold transition">
+              Inquire
+            </button>
           </div>
         </div>
       </div>
@@ -1048,7 +1031,7 @@
           </div>
           <div class="pt-4 border-t border-gold-500/20 flex items-center justify-between text-xs">
             <span class="italic text-parchment-300">Southern Seasonal Collection</span>
-            <button type="button" onclick="savePreviewItem('Mason Jars of Grace Collection', 'The Mercantile — Faith & Keepsakes')" class="font-semibold uppercase tracking-wider text-gold-300 hover:text-white">Save Interest &rarr;</button>
+            <button type="button" onclick="openInquiryModal('Mason Jars of Grace Collection Inquiry')" class="font-semibold uppercase tracking-wider text-gold-300 hover:text-white">Inquire &rarr;</button>
           </div>
         </article>
 
@@ -1347,27 +1330,82 @@
   </section>
 
   <!-- ========================================================================= -->
-  <!-- 16. STAY CONNECTED / CONTACT PREVIEW & BRAND FOOTER (MIDNIGHT PLUM)       -->
+  <!-- 16. CONTACT & INQUIRY SECTION (PHASE 1 LAUNCH CONTACT INTERFACE)          -->
   <!-- ========================================================================= -->
-  <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 bg-plum-900 text-parchment-100 border-t border-gold-500/30">
-    <div class="max-w-3xl mx-auto dark-sanctuary-card rounded-3xl p-8 sm:p-12 text-center space-y-6">
-      <span class="text-xs uppercase tracking-[0.3em] text-gold-400 block">Stay Connected</span>
-      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-parchment-50">Step Into the World of A Southern Soul</h2>
-      <p class="text-xs sm:text-sm text-parchment-300 font-light max-w-xl mx-auto">
-        Be the first to hear about upcoming collections from The Soaking House &amp; Mercantile, Sanctuary availability, The Library releases, and Blessing Blankets outreach.
-      </p>
+  <section id="contact" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 bg-plum-900 text-parchment-100 border-t border-gold-500/30">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
 
-      <form onsubmit="event.preventDefault(); document.getElementById('joinMsg').classList.remove('hidden'); this.reset();" class="max-w-md mx-auto flex flex-col sm:flex-row gap-3">
-        <input type="email" required placeholder="Enter your email address..." aria-label="Email address" class="flex-1 px-5 py-3.5 rounded-full bg-plum-950 border border-gold-500/40 text-sm text-parchment-100 placeholder-parchment-400 focus:outline-none focus:border-gold-400">
-        <button type="submit" class="px-7 py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 text-plum-950 font-bold text-xs uppercase tracking-[0.2em] transition">
-          Join the List
-        </button>
-      </form>
-      <p id="joinMsg" class="hidden text-xs text-gold-300 italic">
-        Thank you. This mockup form preview confirms your email input; live mailing-list integration will connect at launch.
-      </p>
+      <!-- Left: Verified Brand Contact Overview -->
+      <div class="lg:col-span-5 space-y-5">
+        <span class="text-xs uppercase tracking-[0.3em] text-gold-400 block">Contact &amp; Inquiries</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-parchment-50 leading-tight">
+          Connect With <span class="italic font-normal text-gold-300">A Southern Soul</span>
+        </h2>
+        <p class="text-sm text-parchment-300 font-light leading-relaxed">
+          Have a question regarding upcoming bath and candle collections, Sanctuary or Studio sessions, Adventures of Lilly the Alligator, or Blessing Blankets? Reach out directly below.
+        </p>
+
+        <div class="dark-sanctuary-card rounded-2xl p-6 space-y-4 text-xs">
+          <div class="border-b border-gold-500/20 pb-3">
+            <span class="text-[10px] uppercase tracking-[0.22em] text-gold-400 block">Primary Brand</span>
+            <strong class="font-serif text-lg text-parchment-50">A Southern Soul</strong>
+          </div>
+          <div class="border-b border-gold-500/20 pb-3">
+            <span class="text-[10px] uppercase tracking-[0.22em] text-gold-400 block">Founder</span>
+            <strong class="font-serif text-lg text-parchment-50">Jill Alison Hatcher</strong>
+          </div>
+          <div>
+            <span class="text-[10px] uppercase tracking-[0.22em] text-gold-400 block">Official Domain</span>
+            <span class="font-serif text-base text-gold-200">JillAlisonHatcher.com</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Direct Contact Form -->
+      <div class="lg:col-span-7 dark-sanctuary-card rounded-3xl p-7 sm:p-10 space-y-5">
+        <h3 class="font-serif text-2xl font-bold text-parchment-50">Send an Inquiry</h3>
+        <form onsubmit="event.preventDefault(); document.getElementById('contactFormSuccess').classList.remove('hidden'); this.reset();" class="space-y-4 text-xs">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="contactName" class="block uppercase tracking-wider font-semibold text-parchment-200 mb-1.5">Full Name</label>
+              <input id="contactName" type="text" required placeholder="Your name" class="w-full px-4 py-3 rounded-xl bg-plum-950 border border-gold-500/35 text-parchment-100 placeholder-parchment-400 focus:outline-none focus:border-gold-400">
+            </div>
+            <div>
+              <label for="contactEmail" class="block uppercase tracking-wider font-semibold text-parchment-200 mb-1.5">Email Address</label>
+              <input id="contactEmail" type="email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl bg-plum-950 border border-gold-500/35 text-parchment-100 placeholder-parchment-400 focus:outline-none focus:border-gold-400">
+            </div>
+          </div>
+          <div>
+            <label for="contactDivision" class="block uppercase tracking-wider font-semibold text-parchment-200 mb-1.5">Division or Collection of Interest</label>
+            <select id="contactDivision" class="w-full px-4 py-3 rounded-xl bg-plum-950 border border-gold-500/35 text-parchment-100 focus:outline-none focus:border-gold-400">
+              <option>General Inquiry — A Southern Soul</option>
+              <option>The Sanctuary — Soul Coaching &amp; Healing</option>
+              <option>The Studio — Spiritual Fitness &amp; Wellness</option>
+              <option>The Soaking House &amp; Miss Mom's Moonshine</option>
+              <option>The Mercantile (Illume Candles, Vessels, Mason Jars, Wreaths)</option>
+              <option>The Library — Adventures of Lilly the Alligator</option>
+              <option>The Ritual Room — Ritual &amp; Meditation Kits</option>
+              <option>The Gathering Porch</option>
+              <option>The Comfort Cupboard — Blessing Blankets</option>
+            </select>
+          </div>
+          <div>
+            <label for="contactMessage" class="block uppercase tracking-wider font-semibold text-parchment-200 mb-1.5">Message</label>
+            <textarea id="contactMessage" rows="4" required placeholder="Share your question or how we may assist you..." class="w-full px-4 py-3 rounded-xl bg-plum-950 border border-gold-500/35 text-parchment-100 placeholder-parchment-400 focus:outline-none focus:border-gold-400"></textarea>
+          </div>
+          <button type="submit" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 text-plum-950 font-bold uppercase tracking-[0.2em] transition">
+            Submit Inquiry
+          </button>
+        </form>
+        <p id="contactFormSuccess" class="hidden text-xs text-gold-200 bg-plum-950/80 p-3.5 rounded-xl border border-gold-500/35">
+          Thank you for reaching out. This Phase 1 preview confirms your inquiry submission; live email delivery will connect to JillAlisonHatcher.com upon launch.
+        </p>
+      </div>
+
     </div>
   </section>
+
+  </main>
 
   <footer class="bg-[#0F060E] text-parchment-300 border-t border-gold-500/25 pt-16 pb-12 px-4 sm:px-6 lg:px-8 text-xs">
     <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-gold-500/20">
@@ -1413,40 +1451,7 @@
   </footer>
 
   <!-- ========================================================================= -->
-  <!-- PREVIEW CURATION LIST DRAWER (NO FALSE CHECKOUT / PAYMENT CLAIMS)         -->
-  <!-- ========================================================================= -->
-  <div id="previewBagDrawer" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm hidden flex justify-end">
-    <div class="w-full max-w-md bg-plum-950 border-l border-gold-500/40 h-full p-6 sm:p-8 flex flex-col justify-between text-parchment-100">
-      <div class="space-y-4">
-        <div class="flex items-center justify-between border-b border-gold-500/25 pb-4">
-          <div>
-            <span class="text-[10px] uppercase tracking-[0.25em] text-gold-400 block">Interactive Preview</span>
-            <h3 class="font-serif text-2xl font-bold text-parchment-50">Saved Collections</h3>
-          </div>
-          <button type="button" onclick="togglePreviewBag()" class="p-2 text-parchment-300 hover:text-gold-300" aria-label="Close Saved Collections">
-            <i class="fa-solid fa-xmark text-lg"></i>
-          </button>
-        </div>
-
-        <p class="text-xs text-parchment-300 font-light">
-          Bookmark categories, collections, or ritual ideas as you explore. E-commerce cart, pricing, and checkout processing will activate once official product inventory is finalized.
-        </p>
-
-        <div id="savedListContainer" class="space-y-3 max-h-[55vh] overflow-y-auto pr-1">
-          <p class="text-xs italic text-parchment-400 py-6 text-center">No collections saved yet. Click "Save to Preview List" on any offering to add it here.</p>
-        </div>
-      </div>
-
-      <div class="pt-4 border-t border-gold-500/25 space-y-3">
-        <button type="button" onclick="togglePreviewBag(); openInquiryModal('Saved A Southern Soul Collections Inquiry')" class="w-full py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 text-plum-950 font-bold text-xs uppercase tracking-[0.2em] transition">
-          Submit Collection Inquiry
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- ========================================================================= -->
-  <!-- INQUIRY PREVIEW MODAL                                                     -->
+  <!-- INQUIRY MODAL (PHASE 1 INFORMATIONAL REQUESTS — NO PHASE 2 CHECKOUT)      -->
   <!-- ========================================================================= -->
   <div id="inquiryModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4">
     <div class="max-w-lg w-full rounded-3xl bg-parchment-100 text-parchment-900 border-2 border-gold-500/50 p-7 sm:p-9 space-y-5 shadow-2xl">
@@ -1628,9 +1633,9 @@
             <p class="text-xs text-parchment-300 font-light leading-relaxed">${item.desc}</p>
           </div>
           <div class="pt-4 border-t border-gold-500/20 flex items-center justify-between gap-2 text-[11px]">
-            <span class="italic text-parchment-400">Details Pending Launch</span>
-            <button type="button" onclick="savePreviewItem('${item.name.replace(/'/g, "\\'")}', 'The Soaking House Category')" class="px-3.5 py-1.5 rounded-full border border-gold-400/60 text-gold-300 hover:bg-gold-500 hover:text-plum-950 font-semibold uppercase tracking-wider transition">
-              + Save
+            <span class="italic text-parchment-400">Presentation Showcase</span>
+            <button type="button" onclick="openInquiryModal('${item.name.replace(/'/g, "\\'")} — Soaking House Inquiry')" class="px-3.5 py-1.5 rounded-full border border-gold-400/60 text-gold-300 hover:bg-gold-500 hover:text-plum-950 font-semibold uppercase tracking-wider transition">
+              Inquire &rarr;
             </button>
           </div>
         </article>
@@ -1648,67 +1653,7 @@
       renderSoakingCards(filter);
     }
 
-    // 5. Alchemist's Atelier Custom Ritual Explorer
-    const atelierPlans = {
-      rest: {
-        title: 'Evening of Deep Rest',
-        p1: 'Miss Mom’s Moonshine Bubble Bath + Mineral Bath Salts category pairing.',
-        p2: 'Illume Intention Collection Candle in an antique bespoke vessel.'
-      },
-      magnolia: {
-        title: 'Southern Magnolia Warmth',
-        p1: 'Southern Bath Milks + Golden Botanical Oils category pairing.',
-        p2: 'Illume Magnolia Collection Candle paired with a handcrafted Bath Tray.'
-      },
-      clearing: {
-        title: 'Quiet Home Clearing',
-        p1: 'Herbal Tub Teas + Aromatherapy Shower Steamers category pairing.',
-        p2: 'Ritual & Cleansing Tools accompanied by an Affirmation Jar.'
-      },
-      stillness: {
-        title: 'Candlelit Prayer & Stillness',
-        p1: 'Restorative Soaks category paired with unhurried stillness.',
-        p2: 'Illume Prayer Collection Candle & Mason Jar of Grace keepsake.'
-      }
-    };
-    function updateAtelier(mode) {
-      const plan = atelierPlans[mode];
-      if (!plan) return;
-      document.getElementById('atelierSummaryTitle').innerText = plan.title;
-      document.getElementById('atelierPairing1').innerText = plan.p1;
-      document.getElementById('atelierPairing2').innerText = plan.p2;
-      document.querySelectorAll('.atelier-btn').forEach(btn => {
-        if (btn.getAttribute('data-atelier') === mode) {
-          btn.className = 'atelier-btn p-4 rounded-xl border-2 border-amber-600 bg-parchment-100 text-left transition';
-        } else {
-          btn.className = 'atelier-btn p-4 rounded-xl border border-parchment-400 bg-white text-left hover:border-amber-600 transition';
-        }
-      });
-    }
-    function setAtelierMoon(theme) {
-      document.getElementById('atelierMoonDisplay').innerText = theme;
-      document.querySelectorAll('.atelier-moon').forEach(btn => {
-        if (btn.innerText.trim() === theme) {
-          btn.className = 'atelier-moon px-3.5 py-2 rounded-full bg-plum-950 text-gold-200 text-xs transition';
-        } else {
-          btn.className = 'atelier-moon px-3.5 py-2 rounded-full bg-parchment-200 border border-parchment-400 text-parchment-800 text-xs hover:border-amber-600 transition';
-        }
-      });
-    }
-
-    // 6. Illume 3 Wick Styles Selector
-    function selectWick(label) {
-      document.getElementById('wickNote').innerHTML = 'Selected: <strong>' + label + '</strong> — Three distinct handcrafted wick styles will be finalized prior to launch.';
-      document.querySelectorAll('.wick-btn').forEach(btn => {
-        if (label.endsWith(btn.innerText.replace('Style ', ''))) {
-          btn.className = 'wick-btn py-2 px-3 rounded-lg border-2 border-amber-600 bg-parchment-100 text-xs font-semibold text-plum-950';
-        } else {
-          btn.className = 'wick-btn py-2 px-3 rounded-lg border border-parchment-400 bg-white text-xs text-parchment-700 hover:border-amber-600';
-        }
-      });
-    }
-
-    // 7. Ritual Room Moon Phases
+    // 5. Ritual Room Moon Phases (Editorial Presentation)
     const moonPhases = {
       new: {
         title: 'New Moon — Quiet Intentions',
@@ -1746,43 +1691,7 @@
       });
     }
 
-    // 8. Preview Collection Curation Bag (Zero Fake Checkout/Payment Claims)
-    const savedItems = [];
-    function togglePreviewBag() {
-      document.getElementById('previewBagDrawer').classList.toggle('hidden');
-    }
-    function savePreviewItem(name, division) {
-      if (!savedItems.some(i => i.name === name)) {
-        savedItems.push({ name, division });
-      }
-      renderSavedItems();
-      togglePreviewBag();
-    }
-    function removeSavedItem(idx) {
-      savedItems.splice(idx, 1);
-      renderSavedItems();
-    }
-    function renderSavedItems() {
-      document.getElementById('bagCountBadge').innerText = savedItems.length;
-      const container = document.getElementById('savedListContainer');
-      if (savedItems.length === 0) {
-        container.innerHTML = '<p class="text-xs italic text-parchment-400 py-6 text-center">No collections saved yet. Click "Save to Preview List" on any offering to add it here.</p>';
-        return;
-      }
-      container.innerHTML = savedItems.map((item, idx) => `
-        <div class="p-3.5 rounded-xl bg-plum-900/80 border border-gold-500/30 flex items-center justify-between gap-3">
-          <div>
-            <strong class="font-serif text-base text-gold-200 block">${item.name}</strong>
-            <span class="text-[10px] uppercase tracking-wider text-parchment-300">${item.division}</span>
-          </div>
-          <button type="button" onclick="removeSavedItem(${idx})" class="text-parchment-400 hover:text-gold-300 p-1" aria-label="Remove item">
-            <i class="fa-solid fa-trash-can text-xs"></i>
-          </button>
-        </div>
-      `).join('');
-    }
-
-    // 9. Inquiry Preview Modal
+    // 6. Phase 1 Inquiry Modal
     function openInquiryModal(topic) {
       document.getElementById('inquiryModalTitle').innerText = topic;
       document.getElementById('inquirySuccess').classList.add('hidden');
@@ -1796,23 +1705,8 @@
       modal.classList.remove('flex');
     }
 
-    // 10. Gentle Scroll Reveal (Reduced-Motion Aware)
     document.addEventListener('DOMContentLoaded', () => {
       renderSoakingCards('all');
-      const els = document.querySelectorAll('.reveal-on-scroll');
-      if ('IntersectionObserver' in window) {
-        const io = new IntersectionObserver((entries) => {
-          entries.forEach(entry => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('is-visible');
-              io.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.08 });
-        els.forEach(el => io.observe(el));
-      } else {
-        els.forEach(el => el.classList.add('is-visible'));
-      }
     });
   </script>
 </body>
