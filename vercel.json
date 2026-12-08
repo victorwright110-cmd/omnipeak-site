@@ -34,6 +34,11 @@
       "source": "/mockups/a-southern-soul/:path*",
       "destination": "/mockups/ritual-reiki-and-bath/:path*",
       "permanent": false
+    },
+    {
+      "source": "/mockups/ritual-reiki-and-bath/a-southern-soul",
+      "destination": "/mockups/ritual-reiki-and-bath",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -66,8 +71,44 @@
       "destination": "/public/mockups/ritual-reiki-and-bath/index.html"
     },
     {
-      "source": "/mockups/ritual-reiki-and-bath/a-southern-soul",
-      "destination": "/public/mockups/ritual-reiki-and-bath/a-southern-soul.html"
+      "source": "/mockups/ritual-reiki-and-bath/discover",
+      "destination": "/public/mockups/ritual-reiki-and-bath/discover.html"
+    },
+    {
+      "source": "/mockups/ritual-reiki-and-bath/the-sanctuary",
+      "destination": "/public/mockups/ritual-reiki-and-bath/the-sanctuary.html"
+    },
+    {
+      "source": "/mockups/ritual-reiki-and-bath/the-studio",
+      "destination": "/public/mockups/ritual-reiki-and-bath/the-studio.html"
+    },
+    {
+      "source": "/mockups/ritual-reiki-and-bath/the-soaking-house",
+      "destination": "/public/mockups/ritual-reiki-and-bath/the-soaking-house.html"
+    },
+    {
+      "source": "/mockups/ritual-reiki-and-bath/the-mercantile",
+      "destination": "/public/mockups/ritual-reiki-and-bath/the-mercantile.html"
+    },
+    {
+      "source": "/mockups/ritual-reiki-and-bath/the-library",
+      "destination": "/public/mockups/ritual-reiki-and-bath/the-library.html"
+    },
+    {
+      "source": "/mockups/ritual-reiki-and-bath/the-ritual-room",
+      "destination": "/public/mockups/ritual-reiki-and-bath/the-ritual-room.html"
+    },
+    {
+      "source": "/mockups/ritual-reiki-and-bath/the-gathering-porch",
+      "destination": "/public/mockups/ritual-reiki-and-bath/the-gathering-porch.html"
+    },
+    {
+      "source": "/mockups/ritual-reiki-and-bath/the-comfort-cupboard",
+      "destination": "/public/mockups/ritual-reiki-and-bath/the-comfort-cupboard.html"
+    },
+    {
+      "source": "/mockups/ritual-reiki-and-bath/contact",
+      "destination": "/public/mockups/ritual-reiki-and-bath/contact.html"
     },
     {
       "source": "/mockups/ritual-reiki-and-bath/concept-1-moonlit-botanical-apothecary",
