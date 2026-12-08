@@ -63,39 +63,71 @@ function toggleMobileMenu() {
   if (menu) menu.classList.toggle('hidden');
 }
 
-let lastHoverOpenAt = 0;
+let dropdownHoverOpen = false;
+let dropdownPinned = false;
 
 function toggleMoreExperiences(forceState) {
   const panel = document.getElementById('moreExperiencesPanel');
   const btn = document.getElementById('moreExperiencesBtn');
   if (!panel) return;
-  if (typeof forceState === 'boolean') {
-    if (forceState && panel.classList.contains('hidden')) {
-      lastHoverOpenAt = Date.now();
+
+  if (forceState === true) {
+    dropdownHoverOpen = true;
+    panel.classList.remove('hidden');
+    if (btn) btn.setAttribute('aria-expanded', 'true');
+    return;
+  }
+
+  if (forceState === false) {
+    dropdownHoverOpen = false;
+    if (!dropdownPinned) {
+      panel.classList.add('hidden');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
     }
-    panel.classList.toggle('hidden', !forceState);
-    if (btn) btn.setAttribute('aria-expanded', forceState ? 'true' : 'false');
     return;
   }
-  // If mouseenter/touch just opened the menu moments before click, keep it open cleanly.
-  if (!panel.classList.contains('hidden') && Date.now() - lastHoverOpenAt < 400) {
-    return;
+
+  // Click interaction on More Experiences button:
+  if (!panel.classList.contains('hidden')) {
+    if (!dropdownPinned) {
+      // Hovered open, now clicked -> pin it open instead of snapping shut
+      dropdownPinned = true;
+      panel.classList.remove('hidden');
+      if (btn) btn.setAttribute('aria-expanded', 'true');
+    } else {
+      // Already pinned open -> toggle shut cleanly
+      dropdownPinned = false;
+      dropdownHoverOpen = false;
+      panel.classList.add('hidden');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    }
+  } else {
+    dropdownPinned = true;
+    panel.classList.remove('hidden');
+    if (btn) btn.setAttribute('aria-expanded', 'true');
   }
-  const shouldOpen = panel.classList.contains('hidden');
-  panel.classList.toggle('hidden', !shouldOpen);
-  if (btn) btn.setAttribute('aria-expanded', shouldOpen ? 'true' : 'false');
 }
 
 document.addEventListener('click', (e) => {
   const wrap = document.getElementById('moreExperiencesWrap');
   if (wrap && !wrap.contains(e.target)) {
-    toggleMoreExperiences(false);
+    dropdownPinned = false;
+    dropdownHoverOpen = false;
+    const panel = document.getElementById('moreExperiencesPanel');
+    const btn = document.getElementById('moreExperiencesBtn');
+    if (panel) panel.classList.add('hidden');
+    if (btn) btn.setAttribute('aria-expanded', 'false');
   }
 });
 
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') {
-    toggleMoreExperiences(false);
+    dropdownPinned = false;
+    dropdownHoverOpen = false;
+    const panel = document.getElementById('moreExperiencesPanel');
+    const btn = document.getElementById('moreExperiencesBtn');
+    if (panel) panel.classList.add('hidden');
+    if (btn) btn.setAttribute('aria-expanded', 'false');
   }
 });
 
