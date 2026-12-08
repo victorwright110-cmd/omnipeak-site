@@ -19,6 +19,21 @@
       "source": "/mockups/divine-dc-tours/:path*",
       "destination": "/mockups/devine-dc-tours/:path*",
       "permanent": false
+    },
+    {
+      "source": "/mockups/a-southern-soul",
+      "destination": "/mockups/ritual-reiki-and-bath",
+      "permanent": false
+    },
+    {
+      "source": "/mockups/a-southern-soul/",
+      "destination": "/mockups/ritual-reiki-and-bath",
+      "permanent": false
+    },
+    {
+      "source": "/mockups/a-southern-soul/:path*",
+      "destination": "/mockups/ritual-reiki-and-bath/:path*",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -49,22 +64,6 @@
     {
       "source": "/mockups/ritual-reiki-and-bath/",
       "destination": "/public/mockups/ritual-reiki-and-bath/index.html"
-    },
-    {
-      "source": "/mockups/a-southern-soul",
-      "destination": "/public/mockups/ritual-reiki-and-bath/index.html"
-    },
-    {
-      "source": "/mockups/a-southern-soul/",
-      "destination": "/public/mockups/ritual-reiki-and-bath/index.html"
-    },
-    {
-      "source": "/mockups/a-southern-soul/a-southern-soul",
-      "destination": "/public/mockups/ritual-reiki-and-bath/a-southern-soul.html"
-    },
-    {
-      "source": "/mockups/a-southern-soul/:path*",
-      "destination": "/public/mockups/ritual-reiki-and-bath/:path*"
     },
     {
       "source": "/mockups/ritual-reiki-and-bath/a-southern-soul",

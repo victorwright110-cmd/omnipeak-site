@@ -3,7 +3,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <base href="/mockups/ritual-reiki-and-bath/">
   <title>A Southern Soul — Luxury Southern Heritage, Botanical Wellness & Lifestyle | Jill Alison Hatcher</title>
   <meta name="description" content="A Southern Soul by Jill Alison Hatcher. An invitation to live beautifully, intentionally, and wholeheartedly through The Sanctuary, The Studio, The Soaking House, The Mercantile, The Library, The Ritual Room, The Gathering Porch, and The Comfort Cupboard.">
 
@@ -137,15 +136,14 @@
       animation: pulseRing 2.6s infinite;
     }
 
-    /* Scroll Reveal */
+    /* Scroll Visibility (Always Visible to Prevent Empty Flash on Anchor Jumps) */
     .reveal-on-scroll {
-      opacity: 0;
-      transform: translateY(18px);
-      transition: opacity 0.7s ease, transform 0.7s ease;
-    }
-    .reveal-on-scroll.is-visible {
       opacity: 1;
-      transform: translateY(0);
+      transform: none;
+    }
+
+    html, body {
+      overflow-x: clip;
     }
 
     /* Accessible Reduced Motion */
@@ -161,7 +159,7 @@
   </style>
 </head>
 
-<body class="bg-plum-950 text-parchment-100 font-sans antialiased selection:bg-gold-500 selection:text-plum-950 overflow-x-hidden">
+<body class="bg-plum-950 text-parchment-100 font-sans antialiased selection:bg-gold-500 selection:text-plum-950">
 
   <!-- ========================================================================= -->
   <!-- TOP HERITAGE ACCENT BAR                                                   -->
@@ -177,33 +175,33 @@
   <!-- ========================================================================= -->
   <!-- COMPACT LUXURY NAVIGATION HEADER (SECTION 15 IA)                          -->
   <!-- ========================================================================= -->
-  <header class="sticky top-0 z-40 bg-plum-950/95 backdrop-blur-md border-b border-gold-500/25 px-4 sm:px-6 lg:px-8 py-2 transition-all duration-300 shadow-2xl">
-    <div class="max-w-7xl mx-auto flex items-center justify-between gap-3">
+  <header class="sticky top-0 z-40 bg-plum-950/95 backdrop-blur-md border-b border-gold-500/25 px-4 sm:px-6 py-2 transition-all duration-300 shadow-2xl">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-2 xl:gap-4">
 
       <!-- Left Navigation -->
-      <nav aria-label="Primary Left Navigation" class="hidden lg:flex items-center gap-5 xl:gap-7 text-[11px] uppercase tracking-[0.18em] font-medium text-parchment-200">
+      <nav aria-label="Primary Left Navigation" class="hidden lg:flex items-center gap-3.5 xl:gap-6 text-[10.5px] xl:text-[11px] uppercase tracking-[0.11em] xl:tracking-[0.16em] font-medium text-parchment-200">
         <a href="#home" class="hover:text-gold-300 transition py-1 whitespace-nowrap">Home</a>
-        <a href="#discover" class="hover:text-gold-300 transition py-1 whitespace-nowrap">Discover A Southern Soul</a>
+        <a href="#discover" class="hover:text-gold-300 transition py-1 whitespace-nowrap">Discover</a>
         <a href="#sanctuary" class="hover:text-gold-300 transition py-1 whitespace-nowrap">The Sanctuary</a>
         <a href="#studio" class="hover:text-gold-300 transition py-1 whitespace-nowrap">The Studio</a>
       </nav>
 
       <!-- Exact Original A Southern Soul Monogram Crest (Unstretched, Compact & Crisp) -->
       <a href="#home" class="flex items-center justify-center shrink-0 py-0.5 group" aria-label="A Southern Soul Home">
-        <div class="h-16 sm:h-[76px] lg:h-[86px] w-auto flex items-center justify-center">
+        <div class="h-16 sm:h-[74px] lg:h-[84px] w-auto flex items-center justify-center">
           <img src="/mockups/ritual-reiki-and-bath/images/a-southern-soul-logo.png" alt="A Southern Soul — JHA Monogram Crest" class="h-full w-auto object-contain filter drop-shadow-[0_3px_14px_rgba(200,163,74,0.38)] group-hover:scale-[1.03] transition-transform duration-300">
         </div>
       </a>
 
       <!-- Right Navigation & Experiences Dropdown -->
-      <div class="flex items-center gap-3 sm:gap-5">
-        <nav aria-label="Primary Right Navigation" class="hidden lg:flex items-center gap-5 xl:gap-7 text-[11px] uppercase tracking-[0.18em] font-medium text-parchment-200">
-          <a href="#soaking-house" class="hover:text-gold-300 transition py-1 whitespace-nowrap">The Soaking House</a>
-          <a href="#mercantile" class="hover:text-gold-300 transition py-1 whitespace-nowrap">The Mercantile</a>
+      <div class="flex items-center gap-2.5 sm:gap-4">
+        <nav aria-label="Primary Right Navigation" class="hidden lg:flex items-center gap-3.5 xl:gap-6 text-[10.5px] xl:text-[11px] uppercase tracking-[0.11em] xl:tracking-[0.16em] font-medium text-parchment-200">
+          <a href="#soaking-house" class="hover:text-gold-300 transition py-1 whitespace-nowrap">Soaking House</a>
+          <a href="#mercantile" class="hover:text-gold-300 transition py-1 whitespace-nowrap">Mercantile</a>
 
           <!-- More Experiences Dropdown -->
           <div class="relative group">
-            <button type="button" class="inline-flex items-center gap-1.5 hover:text-gold-300 transition py-1 uppercase tracking-[0.18em] whitespace-nowrap focus:outline-none" aria-haspopup="true">
+            <button type="button" class="inline-flex items-center gap-1.5 hover:text-gold-300 transition py-1 uppercase tracking-[0.11em] xl:tracking-[0.16em] whitespace-nowrap focus:outline-none" aria-haspopup="true">
               <span>More Experiences</span>
               <i class="fa-solid fa-chevron-down text-[9px] text-gold-400"></i>
             </button>
