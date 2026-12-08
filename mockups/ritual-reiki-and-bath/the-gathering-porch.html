@@ -106,7 +106,7 @@
   </div>
 
   <!-- SHARED COMPACT WEBSITE HEADER -->
-  <header class="sticky top-0 z-40 bg-plum-950/95 backdrop-blur-md border-b border-gold-500/25 px-4 sm:px-6 py-2 transition-all duration-300 shadow-2xl">
+  <header class="sticky top-0 z-[90] bg-plum-950/95 backdrop-blur-md border-b border-gold-500/25 px-4 sm:px-6 py-2 transition-all duration-300 shadow-2xl">
     <div class="max-w-7xl mx-auto flex items-center justify-between gap-2 xl:gap-4">
 
       <!-- Left Navigation -->
@@ -130,28 +130,28 @@
           <a href="/mockups/ritual-reiki-and-bath/the-soaking-house" class="hover:text-gold-300 transition py-1 whitespace-nowrap">Soaking House</a>
           <a href="/mockups/ritual-reiki-and-bath/the-mercantile" class="hover:text-gold-300 transition py-1 whitespace-nowrap">Mercantile</a>
 
-          <div id="moreExperiencesWrap" class="relative group">
-            <button type="button" onclick="toggleMoreExperiences()" class="inline-flex items-center gap-1.5 hover:text-gold-300 transition py-1 uppercase tracking-[0.11em] xl:tracking-[0.16em] whitespace-nowrap focus:outline-none" aria-haspopup="true">
+          <div id="moreExperiencesWrap" class="relative group" onmouseenter="toggleMoreExperiences(true)" onmouseleave="toggleMoreExperiences(false)">
+            <button id="moreExperiencesBtn" type="button" onclick="toggleMoreExperiences()" class="inline-flex items-center gap-1.5 hover:text-[#E5CB80] transition py-1 uppercase tracking-[0.11em] xl:tracking-[0.16em] whitespace-nowrap focus:outline-none" aria-haspopup="true" aria-expanded="false">
               <span>More Experiences</span>
-              <i class="fa-solid fa-chevron-down text-[9px] text-gold-400"></i>
+              <i class="fa-solid fa-chevron-down text-[9px] text-[#D4B25C]"></i>
             </button>
-            <div id="moreExperiencesPanel" class="hidden group-hover:block group-focus-within:block absolute right-0 top-full pt-2 w-60 z-50">
-              <div class="rounded-2xl bg-plum-900/98 border border-gold-500/35 shadow-2xl p-2 space-y-1 text-left">
-                <a href="/mockups/ritual-reiki-and-bath/the-library" class="block px-3.5 py-2.5 rounded-xl hover:bg-plum-850 text-parchment-100 hover:text-gold-300 transition">
-                  <span class="block font-serif text-sm font-semibold normal-case tracking-wide">The Library</span>
-                  <span class="block text-[10px] text-parchment-400 normal-case tracking-normal">Stories, Books &amp; Imagination</span>
+            <div id="moreExperiencesPanel" class="hidden absolute right-0 top-full pt-2.5 w-64 z-[120]">
+              <div class="rounded-2xl border border-[#C8A34A]/50 shadow-[0_24px_60px_rgba(0,0,0,0.88)] p-2 space-y-1 text-left" style="background-color: #210E1E;">
+                <a href="/mockups/ritual-reiki-and-bath/the-library" class="block px-4 py-3 rounded-xl hover:bg-[#301722] text-[#FAF6EE] hover:text-[#E5CB80] transition">
+                  <span class="block font-serif text-base font-semibold normal-case tracking-wide">The Library</span>
+                  <span class="block text-[11px] text-[#E5CB80]/80 normal-case tracking-normal">Stories, Books &amp; Imagination</span>
                 </a>
-                <a href="/mockups/ritual-reiki-and-bath/the-ritual-room" class="block px-3.5 py-2.5 rounded-xl hover:bg-plum-850 text-parchment-100 hover:text-gold-300 transition">
-                  <span class="block font-serif text-sm font-semibold normal-case tracking-wide">The Ritual Room</span>
-                  <span class="block text-[10px] text-parchment-400 normal-case tracking-normal">Moon Cycles &amp; Intentional Tools</span>
+                <a href="/mockups/ritual-reiki-and-bath/the-ritual-room" class="block px-4 py-3 rounded-xl hover:bg-[#301722] text-[#FAF6EE] hover:text-[#E5CB80] transition">
+                  <span class="block font-serif text-base font-semibold normal-case tracking-wide">The Ritual Room</span>
+                  <span class="block text-[11px] text-[#E5CB80]/80 normal-case tracking-normal">Moon Cycles &amp; Intentional Tools</span>
                 </a>
-                <a href="/mockups/ritual-reiki-and-bath/the-gathering-porch" class="block px-3.5 py-2.5 rounded-xl hover:bg-plum-850 text-parchment-100 hover:text-gold-300 transition">
-                  <span class="block font-serif text-sm font-semibold normal-case tracking-wide">The Gathering Porch</span>
-                  <span class="block text-[10px] text-parchment-400 normal-case tracking-normal">Southern Hospitality</span>
+                <a href="/mockups/ritual-reiki-and-bath/the-gathering-porch" class="block px-4 py-3 rounded-xl hover:bg-[#301722] text-[#FAF6EE] hover:text-[#E5CB80] transition">
+                  <span class="block font-serif text-base font-semibold normal-case tracking-wide">The Gathering Porch</span>
+                  <span class="block text-[11px] text-[#E5CB80]/80 normal-case tracking-normal">Southern Hospitality</span>
                 </a>
-                <a href="/mockups/ritual-reiki-and-bath/the-comfort-cupboard" class="block px-3.5 py-2.5 rounded-xl hover:bg-plum-850 text-parchment-100 hover:text-gold-300 transition">
-                  <span class="block font-serif text-sm font-semibold normal-case tracking-wide">The Comfort Cupboard</span>
-                  <span class="block text-[10px] text-parchment-400 normal-case tracking-normal">Blessing Blankets Outreach</span>
+                <a href="/mockups/ritual-reiki-and-bath/the-comfort-cupboard" class="block px-4 py-3 rounded-xl hover:bg-[#301722] text-[#FAF6EE] hover:text-[#E5CB80] transition">
+                  <span class="block font-serif text-base font-semibold normal-case tracking-wide">The Comfort Cupboard</span>
+                  <span class="block text-[11px] text-[#E5CB80]/80 normal-case tracking-normal">Blessing Blankets Outreach</span>
                 </a>
               </div>
             </div>
@@ -172,7 +172,7 @@
     </div>
 
     <!-- Mobile Navigation Drawer -->
-    <div id="mobileMenu" class="hidden lg:hidden border-t border-gold-500/20 mt-2 py-4 px-2 bg-plum-950/98 max-h-[75vh] overflow-y-auto">
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-gold-500/20 mt-2 py-4 px-2 bg-[#170915] max-h-[75vh] overflow-y-auto">
       <div class="grid grid-cols-2 gap-2 text-xs uppercase tracking-widest text-parchment-200 text-center">
         <a href="/mockups/ritual-reiki-and-bath" class="py-2.5 px-2 rounded-lg bg-plum-900/60 hover:text-gold-300">Home</a>
         <a href="/mockups/ritual-reiki-and-bath/discover" class="py-2.5 px-2 rounded-lg bg-plum-900/60 hover:text-gold-300">Our Story</a>
@@ -191,16 +191,28 @@
 
   <main>
 
-  <section class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 parchment-grain text-parchment-900">
-    <div class="max-w-4xl mx-auto parchment-panel rounded-3xl p-8 sm:p-14 text-center space-y-6">
-      <span class="text-xs uppercase tracking-[0.3em] text-botanical-700 font-semibold block">Division VII &bull; Gracious Southern Hospitality</span>
-      <h1 class="font-cinzel text-4xl sm:text-5xl font-bold text-plum-950">The Gathering Porch</h1>
-      <p class="font-serif italic text-2xl text-amber-700">“A welcoming place shaped by blooming magnolias and unhurried warmth.”</p>
-      <div class="max-w-xl mx-auto p-6 rounded-2xl bg-white/85 border border-parchment-400 text-sm text-parchment-700 font-light space-y-2">
-        <strong class="block uppercase tracking-widest text-[11px] text-botanical-800">Editable Introductory Space</strong>
-        <p>This division is thoughtfully prepared for Jill Alison Hatcher’s upcoming direction, community gatherings, or future announcements.</p>
+  <section class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 parchment-grain text-parchment-900 relative overflow-hidden">
+    <div class="max-w-4xl mx-auto relative">
+      <div class="parchment-panel rounded-3xl p-8 sm:p-14 text-center space-y-7 border border-gold-500/45 shadow-xl relative">
+        <svg class="w-16 h-16 mx-auto text-botanical-700/70" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+          <path d="M50 85 C50 60, 62 42, 82 28 M50 66 C38 50, 22 40, 16 26 M52 44 C64 30, 74 20, 76 10 C60 16, 52 28, 52 44 Z M48 48 C34 36, 22 34, 16 22 C30 28, 42 36, 48 48 Z M50 40 C48 24, 52 12, 60 6 C56 20, 54 30, 50 40 Z"/>
+        </svg>
+        <div class="space-y-3">
+          <span class="text-xs uppercase tracking-[0.3em] text-botanical-700 font-semibold block">Division VII &bull; Gracious Southern Hospitality</span>
+          <h1 class="font-cinzel text-4xl sm:text-5xl font-bold text-plum-950">The Gathering Porch</h1>
+          <p class="font-serif italic text-2xl text-amber-700">“A welcoming place shaped by blooming magnolias and unhurried warmth.”</p>
+        </div>
+        <div class="hairline-gold max-w-xs mx-auto"></div>
+        <div class="max-w-xl mx-auto p-6 sm:p-7 rounded-2xl bg-white/90 border border-gold-500/35 text-sm text-parchment-700 font-light space-y-2 shadow-sm">
+          <span class="inline-block px-3 py-1 rounded-full bg-botanical-100 text-botanical-800 uppercase tracking-[0.22em] text-[10px] font-semibold">Coming Soon</span>
+          <p class="pt-1 leading-relaxed">
+            Rooted in Southern porch hospitality, blooming magnolias, and meaningful fellowship, announcements and upcoming invitations from Jill Alison Hatcher will be shared here soon.
+          </p>
+        </div>
+        <div>
+          <a href="/mockups/ritual-reiki-and-bath/contact?topic=The%20Gathering%20Porch" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-plum-950 hover:bg-plum-850 text-gold-200 font-semibold text-xs uppercase tracking-[0.2em] transition">Inquire About The Gathering Porch &rarr;</a>
+        </div>
       </div>
-      <a href="/mockups/ritual-reiki-and-bath/contact?topic=The%20Gathering%20Porch" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-plum-950 hover:bg-plum-850 text-gold-200 font-semibold text-xs uppercase tracking-[0.2em] transition">Contact Regarding The Gathering Porch &rarr;</a>
     </div>
   </section>
 
@@ -243,6 +255,10 @@
     <div class="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-parchment-400">
       <span>&copy; A Southern Soul &bull; Jill Alison Hatcher &bull; JillAlisonHatcher.com</span>
       <span>The Soaking House honors the apothecary heritage of Ritual Reiki &amp; Bath</span>
+    </div>
+
+    <div class="max-w-7xl mx-auto pt-4 mt-5 border-t border-gold-500/15 text-center text-[11px] tracking-[0.14em] text-parchment-300/80">
+      Website Designed &amp; Developed by <a href="https://omnipeakdigital.com/" target="_blank" rel="noopener noreferrer" class="text-gold-300 hover:text-gold-200 underline underline-offset-4 decoration-gold-500/45 transition font-medium">OmniPeak Digital</a>
     </div>
   </footer>
 

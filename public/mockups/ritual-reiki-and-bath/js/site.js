@@ -63,16 +63,25 @@ function toggleMobileMenu() {
   if (menu) menu.classList.toggle('hidden');
 }
 
-function toggleMoreExperiences() {
+function toggleMoreExperiences(forceState) {
   const panel = document.getElementById('moreExperiencesPanel');
-  if (panel) panel.classList.toggle('hidden');
+  const btn = document.getElementById('moreExperiencesBtn');
+  if (!panel) return;
+  const shouldOpen = typeof forceState === 'boolean' ? forceState : panel.classList.contains('hidden');
+  panel.classList.toggle('hidden', !shouldOpen);
+  if (btn) btn.setAttribute('aria-expanded', shouldOpen ? 'true' : 'false');
 }
 
 document.addEventListener('click', (e) => {
   const wrap = document.getElementById('moreExperiencesWrap');
-  const panel = document.getElementById('moreExperiencesPanel');
-  if (wrap && panel && !wrap.contains(e.target)) {
-    panel.classList.add('hidden');
+  if (wrap && !wrap.contains(e.target)) {
+    toggleMoreExperiences(false);
+  }
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    toggleMoreExperiences(false);
   }
 });
 
@@ -82,7 +91,7 @@ const SANCTUARY_MODALITIES = {
     num: '01',
     title: 'Angel Energy Healing',
     desc: 'A calm, welcoming space created for spiritual peace, emotional steadiness, and thoughtful gentle guidance.',
-    note: 'Session details, practitioner background, and consultation availability will be shared once confirmed by Jill Alison Hatcher.'
+    note: 'Coming soon — private consultation details and availability are shared directly upon inquiry.'
   },
   crystal: {
     num: '02',
@@ -100,7 +109,7 @@ const SANCTUARY_MODALITIES = {
     num: '04',
     title: 'Hypnosis',
     desc: 'Focused relaxation guiding calm inward clarity, supportive mindset shifts, and quiet personal reflection.',
-    note: 'Format and practitioner credentials will be published following final client confirmation.'
+    note: 'Consultation notes and session scheduling are shared privately upon personal inquiry.'
   },
   trauma: {
     num: '05',
