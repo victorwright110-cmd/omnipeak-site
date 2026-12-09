@@ -2,7 +2,9 @@
 window.SOUTHERN_SOUL_CONFIG = {
   // Set to a verified Formspree/Web3Forms/API URL once client email delivery is configured.
   formEndpoint: null,
-  brandEmailDomain: 'JillAlisonHatcher.com'
+  brandEmailDomain: 'JillAlisonHatcher.com',
+  // Terminology configuration: keep "Divisions" active until client approves suggested alternative ("The Spaces of A Southern Soul").
+  divisionTerm: 'Divisions'
 };
 
 tailwind.config = {
@@ -244,25 +246,30 @@ function showMoonshineNote(part) {
   if (b) b.innerText = item.body;
 }
 
-// Soaking House 11 Categories Presentation Filter
+// Soaking House Categories Presentation Filter
 const SOAKING_CATEGORIES = [
   { id: 'moonshine', name: "Miss Mom's Moonshine", tag: 'Signature Collection', icon: 'fa-moon', desc: 'Signature amber-glass bubble bath presentation — Soak in a Little Magic.' },
-  { id: 'teas', name: 'Teas', tag: 'Botanical Steep', icon: 'fa-mug-hot', desc: 'Whole floral and herbal soaking infusions crafted for aromatic tub steeping.' },
-  { id: 'soaks', name: 'Soaks', tag: 'Restorative Blend', icon: 'fa-water', desc: 'Handcrafted soaking blends formulated for unhurried evening rest.' },
-  { id: 'milks', name: 'Bath Milks', tag: 'Velvet Care', icon: 'fa-mortar-pestle', desc: 'Soothing botanical bath milk showcase awaiting final launch details.' },
-  { id: 'salts', name: 'Bath Salts', tag: 'Mineral Soak', icon: 'fa-gem', desc: 'Mineral bath salt collection created for tranquil grounding.' },
-  { id: 'oils', name: 'Oils', tag: 'Golden Elixir', icon: 'fa-droplet', desc: 'Botanical bath and body oil vessels inspired by golden Southern light.' },
-  { id: 'bombs', name: 'Bath Bombs', tag: 'Botanical Fizz', icon: 'fa-circle-dot', desc: 'Handcrafted effervescent bath spheres for unhurried moments.' },
-  { id: 'steamers', name: 'Shower Steamers', tag: 'Aromatic Steam', icon: 'fa-wind', desc: 'Fragrant shower melts bringing botanical warmth into everyday routines.' },
-  { id: 'shave', name: 'Shave Salve', tag: 'Apothecary Care', icon: 'fa-feather', desc: 'Small-batch apothecary salve crafted for gentle skin care.' },
-  { id: 'gentlemens', name: "Gentlemen's Soaks", tag: 'Refined Earth', icon: 'fa-tree', desc: 'Grounded apothecary soaking blends tailored thoughtfully for gentlemen.' },
-  { id: 'trays', name: 'Bath Trays', tag: 'Estate Craft', icon: 'fa-table', desc: 'Artisan wooden bath caddies shaped to hold a candle, book, and teacup.' }
+  { id: 'teas', name: 'Teas', tag: 'Botanical Steep', icon: 'fa-mug-hot', desc: 'Botanical and floral soaking infusions crafted to nourish soul and skin.' },
+  { id: 'soaks', name: 'Soaks', tag: 'Apothecary Blend', icon: 'fa-water', desc: 'Small batch handcrafted soaking blends made with love and intention.' },
+  { id: 'milks', name: 'Milks', tag: 'Velvet Replenishment', icon: 'fa-mortar-pestle', desc: 'All-natural soaking milks for a luxurious soak to savor, cleanse, and renew.' },
+  { id: 'salts', name: 'Salts', tag: 'Mineral Replenishment', icon: 'fa-gem', desc: 'Small batch mineral salts created with botanicals and all natural ingredients.' },
+  { id: 'oils', name: 'Oils', tag: 'Golden Elixir', icon: 'fa-droplet', desc: 'Botanical bath and body oils crafted to nourish soul and skin.' },
+  { id: 'bombs', name: 'Bath Bombs', tag: 'Botanical Effervescence', icon: 'fa-circle-dot', desc: 'Handcrafted all-natural bath bombs created with love and intention.' },
+  { id: 'gentlemens', name: 'For The Gentleman', tag: 'For The Gentleman', icon: 'fa-tree', desc: 'Dedicated gentleman offerings featuring Shower Steamers, Shave Salve, and Soak.' },
+  { id: 'steamers', name: 'Shower Steamers', tag: 'For The Gentleman', icon: 'fa-wind', desc: 'Small batch aromatic shower steamers crafted with all natural ingredients.' },
+  { id: 'shave', name: 'Shave Salve', tag: 'For The Gentleman', icon: 'fa-feather', desc: 'Handcrafted small batch shave salve created for gentle skin nourishment.' },
+  { id: 'gentlemens-soak', name: 'Soak', tag: 'For The Gentleman', icon: 'fa-spa', desc: 'Apothecary soaking preparation curated for The Gentleman.' },
+  { id: 'trays', name: 'Trays for the bath', tag: 'Bath Sanctuary', icon: 'fa-table', desc: 'Thoughtful trays for the bath crafted for an unhurried soaking ritual.' }
 ];
 
 function renderSoakingCards(filter) {
   const grid = document.getElementById('soakingCardsGrid');
   if (!grid) return;
-  const items = filter === 'all' ? SOAKING_CATEGORIES : SOAKING_CATEGORIES.filter(c => c.id === filter);
+  const items = filter === 'all'
+    ? SOAKING_CATEGORIES
+    : (filter === 'gentlemens'
+      ? SOAKING_CATEGORIES.filter(c => c.id === 'gentlemens' || c.tag === 'For The Gentleman')
+      : SOAKING_CATEGORIES.filter(c => c.id === filter));
   grid.innerHTML = items.map(item => `
     <article class="dark-sanctuary-card rounded-2xl p-6 flex flex-col justify-between space-y-5">
       <div class="space-y-3">

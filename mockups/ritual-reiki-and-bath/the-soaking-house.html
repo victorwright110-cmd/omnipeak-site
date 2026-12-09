@@ -199,7 +199,7 @@
           <h1 class="font-cinzel text-4xl sm:text-5xl font-bold text-parchment-50">The Soaking House</h1>
           <p class="font-serif italic text-xl text-gold-300 mt-1">Honoring the bath apothecary roots of Ritual Reiki &amp; Bath</p>
         </div>
-        <p class="text-xs sm:text-sm text-parchment-300 max-w-md font-light">Vintage amber glass aesthetics, botanical illustrations, and handcrafted soaking rituals.</p>
+        <p class="text-xs sm:text-sm text-parchment-200 max-w-xl font-light leading-relaxed">Here in our Apothecary style Soaking House you will discover the ultimate nourishment for soul and skin, and return again and again for replenishment. Each preparation is small batch and handcrafted with love and intention using all natural ingredients. Botanicals and sensory experiences part of the heart of A Southern Soul. We invite you into a luxurious soak. Savor, cleanse, and renew.</p>
       </div>
 
       <!-- MISS MOM'S MOONSHINE SPOTLIGHT -->
@@ -238,22 +238,23 @@
       <div class="space-y-8">
         <div>
           <span class="text-[11px] uppercase tracking-[0.28em] text-gold-400 block mb-1">Bath &amp; Body Presentation</span>
-          <h2 class="font-serif text-2xl sm:text-4xl font-bold text-parchment-50">The Eleven Soaking House Collections</h2>
+          <h2 class="font-serif text-2xl sm:text-4xl font-bold text-parchment-50">The Soaking House Collections</h2>
         </div>
 
         <div class="flex flex-wrap gap-2">
-          <button type="button" onclick="filterSoaking('all')" data-soak="all" class="soak-pill px-4 py-2 rounded-full bg-gold-500 text-plum-950 font-bold text-xs uppercase tracking-wider transition">All (11)</button>
-          <button type="button" onclick="filterSoaking('moonshine')" data-soak="moonshine" class="soak-pill px-3.5 py-2 rounded-full bg-plum-950/70 border border-gold-500/30 text-parchment-200 hover:border-gold-400 text-xs uppercase tracking-wider transition">Miss Mom's Moonshine</button>
+          <button type="button" onclick="filterSoaking('all')" data-soak="all" class="soak-pill px-4 py-2 rounded-full bg-gold-500 text-plum-950 font-bold text-xs uppercase tracking-wider transition">All (12)</button>
           <button type="button" onclick="filterSoaking('teas')" data-soak="teas" class="soak-pill px-3.5 py-2 rounded-full bg-plum-950/70 border border-gold-500/30 text-parchment-200 hover:border-gold-400 text-xs uppercase tracking-wider transition">Teas</button>
           <button type="button" onclick="filterSoaking('soaks')" data-soak="soaks" class="soak-pill px-3.5 py-2 rounded-full bg-plum-950/70 border border-gold-500/30 text-parchment-200 hover:border-gold-400 text-xs uppercase tracking-wider transition">Soaks</button>
-          <button type="button" onclick="filterSoaking('milks')" data-soak="milks" class="soak-pill px-3.5 py-2 rounded-full bg-plum-950/70 border border-gold-500/30 text-parchment-200 hover:border-gold-400 text-xs uppercase tracking-wider transition">Bath Milks</button>
-          <button type="button" onclick="filterSoaking('salts')" data-soak="salts" class="soak-pill px-3.5 py-2 rounded-full bg-plum-950/70 border border-gold-500/30 text-parchment-200 hover:border-gold-400 text-xs uppercase tracking-wider transition">Bath Salts</button>
+          <button type="button" onclick="filterSoaking('moonshine')" data-soak="moonshine" class="soak-pill px-3.5 py-2 rounded-full bg-plum-950/70 border border-gold-500/30 text-parchment-200 hover:border-gold-400 text-xs uppercase tracking-wider transition">Miss Mom's Moonshine</button>
+          <button type="button" onclick="filterSoaking('milks')" data-soak="milks" class="soak-pill px-3.5 py-2 rounded-full bg-plum-950/70 border border-gold-500/30 text-parchment-200 hover:border-gold-400 text-xs uppercase tracking-wider transition">Milks</button>
+          <button type="button" onclick="filterSoaking('salts')" data-soak="salts" class="soak-pill px-3.5 py-2 rounded-full bg-plum-950/70 border border-gold-500/30 text-parchment-200 hover:border-gold-400 text-xs uppercase tracking-wider transition">Salts</button>
           <button type="button" onclick="filterSoaking('oils')" data-soak="oils" class="soak-pill px-3.5 py-2 rounded-full bg-plum-950/70 border border-gold-500/30 text-parchment-200 hover:border-gold-400 text-xs uppercase tracking-wider transition">Oils</button>
           <button type="button" onclick="filterSoaking('bombs')" data-soak="bombs" class="soak-pill px-3.5 py-2 rounded-full bg-plum-950/70 border border-gold-500/30 text-parchment-200 hover:border-gold-400 text-xs uppercase tracking-wider transition">Bath Bombs</button>
+          <button type="button" onclick="filterSoaking('gentlemens')" data-soak="gentlemens" class="soak-pill px-3.5 py-2 rounded-full bg-plum-950/70 border border-gold-500/30 text-parchment-200 hover:border-gold-400 text-xs uppercase tracking-wider transition">For The Gentleman</button>
           <button type="button" onclick="filterSoaking('steamers')" data-soak="steamers" class="soak-pill px-3.5 py-2 rounded-full bg-plum-950/70 border border-gold-500/30 text-parchment-200 hover:border-gold-400 text-xs uppercase tracking-wider transition">Shower Steamers</button>
           <button type="button" onclick="filterSoaking('shave')" data-soak="shave" class="soak-pill px-3.5 py-2 rounded-full bg-plum-950/70 border border-gold-500/30 text-parchment-200 hover:border-gold-400 text-xs uppercase tracking-wider transition">Shave Salve</button>
-          <button type="button" onclick="filterSoaking('gentlemens')" data-soak="gentlemens" class="soak-pill px-3.5 py-2 rounded-full bg-plum-950/70 border border-gold-500/30 text-parchment-200 hover:border-gold-400 text-xs uppercase tracking-wider transition">Gentlemen's Soaks</button>
-          <button type="button" onclick="filterSoaking('trays')" data-soak="trays" class="soak-pill px-3.5 py-2 rounded-full bg-plum-950/70 border border-gold-500/30 text-parchment-200 hover:border-gold-400 text-xs uppercase tracking-wider transition">Bath Trays</button>
+          <button type="button" onclick="filterSoaking('gentlemens-soak')" data-soak="gentlemens-soak" class="soak-pill px-3.5 py-2 rounded-full bg-plum-950/70 border border-gold-500/30 text-parchment-200 hover:border-gold-400 text-xs uppercase tracking-wider transition">Soak</button>
+          <button type="button" onclick="filterSoaking('trays')" data-soak="trays" class="soak-pill px-3.5 py-2 rounded-full bg-plum-950/70 border border-gold-500/30 text-parchment-200 hover:border-gold-400 text-xs uppercase tracking-wider transition">Trays for the bath</button>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5" id="soakingCardsGrid"></div>
